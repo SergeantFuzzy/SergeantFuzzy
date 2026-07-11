@@ -1,4 +1,4 @@
-## Hey! 👋  I'm SergeantFuzzy, and welcome to my profile!
+## Hey! 👋  I'm PixelProtocol, and welcome to my profile!
 
 ### Public Minecraft Resources
 [![SpigotMC](https://img.shields.io/badge/SpigotMC-Author%20Profile-F15A24?style=for-the-badge)](https://www.spigotmc.org/resources/authors/sergeantfuzzy.2381975/)
